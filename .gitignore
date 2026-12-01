@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.pytest_cache/
+# Yelp Open Dataset terms don't allow redistributing the data, so keep anything
+# containing review text out of git: the prepared data, LLM caches, hand labels,
+# and the mismatch CSV (it has snippets). Summary JSON results are fine to commit.
+reviews.jsonl
+yelp_dataset/
+labels.jsonl
+results/*cache*.jsonl
+results/mismatch_flags.csv
