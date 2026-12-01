@@ -1,0 +1,98 @@
+{
+  "data": "sample_reviews.jsonl",
+  "reviews": 200,
+  "train": 100,
+  "test": 100,
+  "majority_baseline": 0.2,
+  "seed": 0,
+  "fake": true,
+  "results": {
+    "TF-IDF text only (logistic)": {
+      "accuracy": 0.49,
+      "mse": 0.93,
+      "mae": 0.65,
+      "within_one": 0.86,
+      "macro_f1": 0.4717,
+      "recall_by_star": {
+        "1": 0.7,
+        "2": 0.55,
+        "3": 0.3,
+        "4": 0.15,
+        "5": 0.75
+      },
+      "invalid_outputs": 0,
+      "train_seconds": 0.03,
+      "predict_ms_per_1k": 28.1,
+      "sees": "text"
+    },
+    "TF-IDF + user/business stats (logistic)": {
+      "accuracy": 0.74,
+      "mse": 0.26,
+      "mae": 0.26,
+      "within_one": 1.0,
+      "macro_f1": 0.7334,
+      "recall_by_star": {
+        "1": 0.85,
+        "2": 0.65,
+        "3": 0.5,
+        "4": 0.7,
+        "5": 1.0
+      },
+      "invalid_outputs": 0,
+      "train_seconds": 0.02,
+      "predict_ms_per_1k": 47.5,
+      "sees": "text + stats"
+    },
+    "TF-IDF + stats, class-balanced": {
+      "accuracy": 0.74,
+      "mse": 0.26,
+      "mae": 0.26,
+      "within_one": 1.0,
+      "macro_f1": 0.7334,
+      "recall_by_star": {
+        "1": 0.85,
+        "2": 0.65,
+        "3": 0.5,
+        "4": 0.7,
+        "5": 1.0
+      },
+      "invalid_outputs": 0,
+      "train_seconds": 0.02,
+      "predict_ms_per_1k": 45.5,
+      "sees": "text + stats"
+    },
+    "LLM: keyword stub (fake, not a model)": {
+      "accuracy": 0.54,
+      "mse": 0.61,
+      "mae": 0.51,
+      "within_one": 0.95,
+      "macro_f1": 0.4897,
+      "recall_by_star": {
+        "1": 0.95,
+        "2": 0.25,
+        "3": 0.35,
+        "4": 0.2,
+        "5": 0.95
+      },
+      "invalid_outputs": 0,
+      "sees": "text",
+      "first_try_valid": 1.0,
+      "tokens_per_review": 0.0,
+      "cost_per_1k_reviews_usd": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "this_run": {
+        "model_calls": 100,
+        "cache_hits": 0,
+        "hit_rate": 0.0,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": null,
+        "cache_lookup_ms_p50": null,
+        "cache_lookup_ms_p95": null,
+        "cache_lines_skipped_on_load": 0,
+        "wall_seconds": 0.02
+      }
+    }
+  }
+}
